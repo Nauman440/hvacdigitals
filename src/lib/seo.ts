@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://hvacdigitals.com").replace(/\/$/, "");
+// Must match the domain Vercel serves as primary (hvacdigitals.com redirects to www).
+// Canonicals, the sitemap and robots.txt all use this; a mismatch stops Google indexing pages.
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.hvacdigitals.com").replace(/\/$/, "");
 export const SITE_NAME = "HVAC Digitals";
 export const TWITTER_HANDLE = "@hvacdigitals";
 export const DEFAULT_OG_IMAGE = "/opengraph.jpg";
